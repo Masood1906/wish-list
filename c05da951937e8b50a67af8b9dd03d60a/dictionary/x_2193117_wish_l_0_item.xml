@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element db_object_id="6a4ea9d1937e8b50a67af8b9dd03d66f" label="wish item" max_length="40" name="x_2193117_wish_l_0_item" type="collection">
+        <element label="URL" max_length="1024" name="url" type="url"/>
         <element display="true" label="Item" mandatory="true" max_length="125" name="item" type="string"/>
+        <element label="Quantity" max_length="40" name="quantity" type="string"/>
         <element label="Requester" mandatory="true" max_length="40" name="requester" reference="sys_user" type="reference"/>
     </element>
 </database>
